@@ -1,4 +1,4 @@
-![Fergie Bermudez Goumachvili: computer engineering, embedded systems, ESP32 firmware, computer vision, RF and circuits](assets/banner.svg)
+![Fergie Bermudez Goumachvili: computer engineering, embedded systems, ESP32 firmware, computer vision, RF and circuits](https://raw.githubusercontent.com/FergieBermudez/FergieBermudez/cb962c5844e91c695f9fbf0b1a17f01ba63fc974/assets/banner.svg)
 
 # Fergie Bermudez Goumachvili
 
