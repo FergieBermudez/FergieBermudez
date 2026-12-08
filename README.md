@@ -6,7 +6,7 @@ Computer engineering student at Florida Atlantic University in the combined B.S.
 
 **Guarded View**: Senior Design capstone, presenting at the FAU Fall 2026 Senior Design Showcase (Project 29). A sponsored, patent-based app that decrypts a shared photo only while the recipient's surroundings meet the sender's rules. I owned situational assessment: on-device MediaPipe face counting (about 12 ms per frame), covered-lens detection, camera fallback, and end-to-end tests with AES-256-GCM encryption. *Private repository.*
 
-**Smart Home Security System**: Embedded System Design, three-person team. Five ESP32 boards: three sensor nodes send 14 sensor readings to a main controller over ESP-NOW every 200 ms, and an ESP32-CAM streams the front door. I wrote the Arduino firmware, built the phone web app served by the main board, and helped assemble the circuits. *Private repository.*
+**Smart Home Security System**: Embedded System Design, three-person team. Five ESP32 boards: three sensor nodes send 14 sensor readings to a main controller over ESP-NOW every 200 ms, and an ESP32-CAM streams the front door. I wrote the Arduino firmware, built the phone web app served by the main board, and helped assemble the circuits. [Code, wiring and setup](https://github.com/FergieBermudez/SRF-Smart-Home-Security).
 
 **[StudyVault](https://github.com/FergieBermudez/study-vault)** ([live app](https://gleeful-trifle-4ff159.netlify.app)): React and Supabase web app with sign-in and a PostgreSQL database whose row-level security limits each user to their own records.
 
